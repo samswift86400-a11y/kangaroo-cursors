@@ -1,4 +1,4 @@
-序号,文件名,中文状态,Win11 设置角色,注册表键,参考包短名,图案动作,热点(256基准)
+﻿序号,文件名,中文状态,Win11 设置角色,注册表键,参考包短名,图案动作,热点(256基准)
 1,normal_select.cur,正常选择,Normal select,Arrow,pointer.cur,抱深灰大箭头,"18,18"
 2,text_select.cur,文本选择,Text select,IBeam,beam.cur,抱 I 形光标,"128,128"
 3,link_select.cur,链接选择,Link select,Hand,link.cur,手指向左上,"18,18"
